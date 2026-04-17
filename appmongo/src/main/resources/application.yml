@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: appmongo
+
+  data:
+    mongodb:
+      uri: mongodb+srv://USER:PASSWORD@cluster.mongodb.net/
+      database: mongodbaula
